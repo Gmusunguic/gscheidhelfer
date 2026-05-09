@@ -1,0 +1,476 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   APPLE POLISH LAYER — loads last, overrides with minimal specificity
+   Principle: quiet the noise. No decoration, only refinement.
+   Every rule here exists to answer "would Apple ship this?" with yes.
+   ═══════════════════════════════════════════════════════════════════════ */
+
+/* ── 1. Unified timing tokens ─────────────────────────────────────────
+   Apple uses 160–220ms for hovers, 280–350ms for transitions between
+   states. ease-out (not cubic-bezier gymnastics) for the vast majority. */
+:root {
+  --ap-fast: 160ms;
+  --ap-base: 200ms;
+  --ap-slow: 280ms;
+  --ap-ease: cubic-bezier(0.25, 0.1, 0.25, 1);   /* Apple's "ease" */
+  --ap-out:  cubic-bezier(0.16, 1, 0.3, 1);      /* iOS ease-out */
+
+  /* Unified shadow system — softer, cooler, less saturated */
+  --ap-sh-1: 0 1px 2px rgba(15,45,92,.04), 0 2px 6px rgba(15,45,92,.04);
+  --ap-sh-2: 0 2px 4px rgba(15,45,92,.04), 0 8px 20px rgba(15,45,92,.06);
+  --ap-sh-3: 0 4px 8px rgba(15,45,92,.05), 0 16px 40px rgba(15,45,92,.08);
+  --ap-sh-hover: 0 4px 12px rgba(15,45,92,.06), 0 20px 48px rgba(15,45,92,.10);
+}
+
+/* ── 2. Typography refinement ─────────────────────────────────────────
+   Tighten tracking on headlines (Apple hallmark). Soften body color
+   slightly (pure #1a1a1a feels harsh, #1d1d1f is Apple's actual body). */
+body {
+  -webkit-font-smoothing: antialiased !important;
+  -moz-osx-font-smoothing: grayscale !important;
+  text-rendering: optimizeLegibility;
+}
+
+/* Headlines: tighter tracking, warmer color, better line-height */
+.hero__h1,
+.section-title,
+.svc-card__title,
+.testi-text,
+.form-card__title,
+.bk-modal__title,
+h1, h2, h3 {
+  letter-spacing: -0.022em !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+.hero__h1 {
+  letter-spacing: -0.035em !important;
+  line-height: 1.04 !important;
+}
+
+.section-title {
+  letter-spacing: -0.028em !important;
+  line-height: 1.08 !important;
+}
+
+/* Body copy: the small readability details */
+.hero__lead,
+.hero__seo,
+.section-sub,
+.svc-card__desc,
+.testi-text,
+.hr-content__body,
+.hr-content__intro,
+.local-content__p,
+.step__desc,
+.hiw-step__desc {
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: -0.003em;
+}
+
+/* Eyebrows / overlines — less aggressive tracking */
+.eyebrow,
+.svc-card__tagline,
+.trust-strip__label,
+.pricing-card__name,
+.trust-badge__label {
+  letter-spacing: 0.08em !important;
+}
+
+/* ── 3. Micro-interactions — quiet everything ─────────────────────────
+   Cap all hover lifts at -2px. Cap all hover scales at 1.02. This alone
+   moves the site from "animated" to "refined". */
+
+/* Primary buttons — the most seen interaction on the site */
+.btn,
+.btn--primary,
+.btn--navy,
+.btn--outline,
+.btn--ghost,
+.btn--lg,
+.btn--sm,
+.btn--how-cta,
+.hiw-step__link,
+.coverage__map-link {
+  transition: transform var(--ap-base) var(--ap-out),
+              box-shadow var(--ap-base) var(--ap-out),
+              background-color var(--ap-base) var(--ap-out),
+              border-color var(--ap-base) var(--ap-out),
+              color var(--ap-base) var(--ap-out),
+              filter var(--ap-base) var(--ap-out) !important;
+}
+
+.btn--primary:hover,
+.btn--navy:hover,
+.btn--outline:hover,
+.btn--ghost:hover,
+.btn--how-cta:hover {
+  transform: translateY(-1px) !important;
+  filter: none !important;
+  animation: none !important;
+}
+
+.btn--primary:active,
+.btn--navy:active,
+.btn--outline:active,
+.btn--ghost:active {
+  transform: translateY(0) scale(0.99) !important;
+  transition-duration: var(--ap-fast) !important;
+}
+
+/* Kill the pulsing animation on the how-cta button — it's anti-Apple */
+.btn--how-cta {
+  animation: none !important;
+}
+
+/* Service cards — the centerpiece of the home page */
+.svc-card {
+  transition: transform var(--ap-slow) var(--ap-out),
+              box-shadow var(--ap-slow) var(--ap-out) !important;
+  box-shadow: var(--ap-sh-2) !important;
+}
+.svc-card:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: var(--ap-sh-hover) !important;
+}
+.svc-card:hover .svc-card__img,
+.svc-card:hover .svc-card__slide img {
+  transform: scale(1.02) !important;
+  transition-duration: 500ms !important;
+}
+
+/* How-it-works steps */
+.hiw-step {
+  transition: transform var(--ap-slow) var(--ap-out),
+              box-shadow var(--ap-slow) var(--ap-out) !important;
+  box-shadow: var(--ap-sh-1) !important;
+}
+.hiw-step:hover {
+  transform: translateY(-3px) !important;
+  box-shadow: var(--ap-sh-2) !important;
+}
+
+/* Testimonial cards */
+.testi-card,
+.tprem-card {
+  transition: transform var(--ap-slow) var(--ap-out),
+              box-shadow var(--ap-slow) var(--ap-out) !important;
+}
+.tprem-card:hover {
+  transform: translateY(-3px) !important;
+  box-shadow: var(--ap-sh-hover) !important;
+}
+
+/* Steps cards in "how" section */
+.step:hover .step__card {
+  transform: translateY(-3px) !important;
+  box-shadow: 0 16px 40px rgba(0,0,0,.2), 0 0 0 1px rgba(90,202,42,.12) !important;
+}
+.step:hover .step__badge {
+  transform: scale(1.04) !important;
+}
+
+/* Trust badges — were too jumpy */
+.trust-badge {
+  transition: transform var(--ap-base) var(--ap-out) !important;
+}
+
+/* Navigation links — tighter, snappier */
+.nav__link {
+  transition: color var(--ap-fast) var(--ap-out),
+              background-color var(--ap-fast) var(--ap-out) !important;
+}
+.nav__link:hover {
+  transform: none !important;
+}
+.nav__link:hover::after {
+  transition-duration: var(--ap-base) !important;
+}
+
+/* Nav CTA button */
+.nav__cta {
+  transition: transform var(--ap-base) var(--ap-out),
+              box-shadow var(--ap-base) var(--ap-out) !important;
+}
+.nav__cta:hover {
+  transform: translateY(-1px) scale(1.02) !important;
+}
+.nav__cta:active {
+  transform: translateY(0) scale(0.98) !important;
+  transition-duration: var(--ap-fast) !important;
+}
+
+/* Logo */
+.nav__logo:hover img {
+  transform: scale(1.02) translateY(0) !important;
+  filter: drop-shadow(0 4px 12px rgba(76,187,26,.28)) !important;
+  transition: transform var(--ap-base) var(--ap-out),
+              filter var(--ap-base) var(--ap-out) !important;
+}
+
+/* Social icons in footer — were bouncy */
+.fsoc:hover {
+  transform: translateY(-2px) scale(1.03) !important;
+  transition: transform var(--ap-base) var(--ap-out),
+              box-shadow var(--ap-base) var(--ap-out),
+              background var(--ap-base) var(--ap-out) !important;
+}
+
+/* About / Herzens-regel image */
+.hr-image__frame {
+  transition: transform var(--ap-slow) var(--ap-out),
+              box-shadow var(--ap-slow) var(--ap-out) !important;
+}
+
+/* Testimonial arrows */
+.testi-arrow {
+  transition: background var(--ap-base) var(--ap-out),
+              transform var(--ap-base) var(--ap-out),
+              box-shadow var(--ap-base) var(--ap-out) !important;
+}
+.testi-arrow:hover {
+  transform: translateY(-50%) scale(1.04) !important;
+}
+
+/* FAQ items */
+.faq__item {
+  transition: border-color var(--ap-base) var(--ap-out),
+              box-shadow var(--ap-base) var(--ap-out) !important;
+}
+.faq__q {
+  transition: color var(--ap-base) var(--ap-out) !important;
+}
+.faq__icon {
+  transition: background var(--ap-base) var(--ap-out),
+              border-color var(--ap-base) var(--ap-out),
+              color var(--ap-base) var(--ap-out),
+              transform var(--ap-slow) var(--ap-out) !important;
+}
+
+/* Coverage location chips */
+.coverage__loc {
+  transition: transform var(--ap-base) var(--ap-out),
+              box-shadow var(--ap-base) var(--ap-out) !important;
+}
+.coverage__loc:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--ap-sh-2);
+}
+
+/* ── 4. Shadows — unify and soften ────────────────────────────────────
+   Existing shadows were mixed warm/cool with inconsistent opacity.
+   Replace with a single cool-blue system. */
+.form-card {
+  box-shadow: var(--ap-sh-3) !important;
+}
+
+.hr-image__frame {
+  box-shadow: var(--ap-sh-3) !important;
+}
+
+.hero__media {
+  /* simpler, less garish ring */
+  box-shadow: 0 20px 48px rgba(9,29,61,.22),
+              0 0 0 1px rgba(15,45,92,.06) !important;
+}
+
+.about__photo-frame {
+  box-shadow: var(--ap-sh-3) !important;
+}
+
+.coverage__map-card {
+  box-shadow: var(--ap-sh-2) !important;
+}
+
+/* ── 5. Focus states — the professional touch Apple always nails ──── */
+:focus-visible {
+  outline: 2px solid var(--green-dk, #389912) !important;
+  outline-offset: 3px !important;
+  border-radius: 6px;
+}
+.btn:focus-visible,
+.nav__cta:focus-visible,
+.nav__link:focus-visible,
+.bk-submit:focus-visible {
+  outline-offset: 4px !important;
+}
+
+/* ── 6. Forms — tighter, more considered ────────────────────────────── */
+.fg input,
+.fg textarea,
+.fg select,
+.bk-field input,
+.bk-field select {
+  transition: border-color var(--ap-base) var(--ap-out),
+              box-shadow var(--ap-base) var(--ap-out),
+              background var(--ap-base) var(--ap-out) !important;
+}
+
+.fg input:focus,
+.fg textarea:focus,
+.fg select:focus,
+.bk-field input:focus,
+.bk-field select:focus {
+  box-shadow: 0 0 0 3px rgba(76,187,26,.15) !important;
+}
+
+/* ── 7. Ticker — was too fast / aggressive ──────────────────────────── */
+.ticker__track {
+  animation-duration: 44s !important; /* was 28s — slower feels calmer */
+}
+
+/* ── 8. Disable the ken-burns animation on mobile (battery + CLS) ──── */
+@media (max-width: 768px) {
+  .hero__media img {
+    animation: none !important;
+  }
+}
+
+/* ── 9. Reveal animations — tighten timing ─────────────────────────── */
+.reveal {
+  transition: opacity 700ms var(--ap-out),
+              transform 700ms var(--ap-out) !important;
+  transform: translateY(16px) !important; /* was 28px — less motion */
+}
+.reveal.in {
+  transform: none !important;
+}
+
+/* ── 10. Hero — small rhythm fix ─────────────────────────────────────
+   Subtle bump to spacing between badge/h1/lead on desktop where the
+   original padding felt crammed once content was top-aligned. */
+@media (min-width: 1025px) {
+  .hero__badge {
+    margin-bottom: 24px !important;
+  }
+  .hero__h1 {
+    margin-bottom: 20px !important;
+  }
+  .hero__lead {
+    margin-bottom: 12px !important;
+  }
+  .hero__seo {
+    margin-bottom: 32px !important;
+  }
+}
+
+/* ── 11. WhatsApp float — was too attention-grabbing ─────────────── */
+.wa-float {
+  box-shadow: 0 4px 16px rgba(37,211,102,.28),
+              0 12px 32px rgba(37,211,102,.18) !important;
+  transition: transform var(--ap-base) var(--ap-out),
+              box-shadow var(--ap-base) var(--ap-out) !important;
+}
+.wa-float:hover {
+  transform: translateY(-2px) scale(1.02) !important;
+  filter: none !important;
+}
+
+/* ── 12. Back-to-top button — subtler ──────────────────────────────── */
+.btt {
+  transition: opacity var(--ap-base) var(--ap-out),
+              transform var(--ap-base) var(--ap-out),
+              background var(--ap-base) var(--ap-out),
+              color var(--ap-base) var(--ap-out) !important;
+}
+.btt:hover {
+  transform: translateY(-2px) !important;
+}
+
+/* ── 13. Header scroll state — less dramatic ──────────────────────── */
+.hdr {
+  transition: background 300ms var(--ap-out),
+              box-shadow 300ms var(--ap-out),
+              border-bottom-color 300ms var(--ap-out) !important;
+}
+.hdr.scrolled {
+  box-shadow: 0 1px 0 rgba(15,45,92,.06),
+              0 8px 24px rgba(15,45,92,.06) !important;
+}
+
+/* ── 14. Pricing cards — the premium-feel centerpiece ──────────────── */
+.pricing-card {
+  transition: transform var(--ap-slow) var(--ap-out),
+              box-shadow var(--ap-slow) var(--ap-out) !important;
+}
+.pricing-card:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 20px 56px rgba(0,0,0,.28) !important;
+}
+
+/* ── 15. Comp-col — comparison cards ──────────────────────────────── */
+.comp-col {
+  transition: transform var(--ap-slow) var(--ap-out),
+              box-shadow var(--ap-slow) var(--ap-out) !important;
+}
+
+/* ── 16. Respect reduced motion fully ─────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .ticker__track,
+  .hero__media img,
+  .hero__badge-dot,
+  .urgency-bar__dot {
+    animation: none !important;
+  }
+}
+
+/* ── 17. Fix one genuine layout inconsistency: testi-dot spacing ── */
+.testi-dots {
+  gap: 6px !important;
+}
+.testi-dot {
+  transition: background var(--ap-base) var(--ap-out),
+              width var(--ap-base) var(--ap-out) !important;
+}
+
+/* ── 18. Mobile CTA bar — more premium material ───────────────────── */
+.mobile-cta__call,
+.mobile-cta__wa {
+  transition: transform var(--ap-fast) var(--ap-out),
+              filter var(--ap-fast) var(--ap-out) !important;
+}
+.mobile-cta__call:active,
+.mobile-cta__wa:active {
+  transform: scale(0.97) !important;
+}
+
+/* ── 19. Cookie banner — softer entrance ──────────────────────────── */
+.cookie-banner {
+  transition: transform 320ms var(--ap-out) !important;
+}
+.cookie-btn {
+  transition: background var(--ap-fast) var(--ap-out),
+              transform var(--ap-fast) var(--ap-out) !important;
+}
+.cookie-btn:active {
+  transform: scale(0.98);
+}
+
+/* ── 20. The detail that separates 9/10 from 9.8/10: selection color */
+::selection {
+  background: rgba(76,187,26,.22);
+  color: #0F2D5C;
+}
+
+/* END APPLE POLISH LAYER */
+
+
+/* 2026 premium enhancement layer */
+.hero, .glass-card, .service-card {
+  backdrop-filter: blur(18px);
+}
+.hero__content h1 {
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+.btn-primary, .cta-primary {
+  box-shadow: 0 12px 32px rgba(15,45,92,.22);
+}
+img {
+  content-visibility: auto;
+}

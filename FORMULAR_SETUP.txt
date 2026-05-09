@@ -1,0 +1,75 @@
+══════════════════════════════════════════════════════════════
+  GSCHEIDHELFER — E-MAIL FORMULAR EINRICHTUNG
+  Ziel-E-Mail: asnethschmid@gscheidhelfer.de
+══════════════════════════════════════════════════════════════
+
+WIE ES FUNKTIONIERT
+────────────────────────────────────────────────────────────
+Wenn ein Kunde ein Formular absendet, passiert BEIDES:
+
+  ① Die Anfrage wird in "form_submissions.log" auf dem Server
+    gespeichert (IMMER — als Backup, auch wenn E-Mail fehlt).
+
+  ② Eine E-Mail wird an asnethschmid@gscheidhelfer.de gesendet.
+
+────────────────────────────────────────────────────────────
+OPTION A — OHNE SMTP (Sofort nutzen, kein Konto nötig)
+────────────────────────────────────────────────────────────
+Einfach so hochladen — fertig. PHP mail() wird automatisch
+verwendet. Funktioniert auf: IONOS, Strato, All-Inkl, Hetzner,
+cPanel-Hosts, etc.
+
+Falls E-Mails trotzdem nicht ankommen: Weiter zu Option B.
+
+────────────────────────────────────────────────────────────
+OPTION B — MIT SMTP (Empfohlen, 100% Zustellbarkeit)
+────────────────────────────────────────────────────────────
+Schritt 1: Kostenloses Konto bei smtp2go.com erstellen
+  → https://www.smtp2go.com (1.000 E-Mails/Monat kostenlos)
+  → Registrieren → Einstellungen → SMTP-Nutzer → Neuen Nutzer anlegen
+
+Schritt 2: In send_mail.php diese 5 Zeilen anpassen:
+
+  define('SMTP_ENABLED', true);          ← true eintragen
+  define('SMTP_HOST',    'mail.smtp2go.com');
+  define('SMTP_PORT',    587);
+  define('SMTP_USER',    'IHR_BENUTZERNAME');  ← aus smtp2go
+  define('SMTP_PASS',    'IHR_PASSWORT');      ← aus smtp2go
+
+Schritt 3: Datei speichern und hochladen → fertig.
+
+────────────────────────────────────────────────────────────
+BACKUP — LOG-DATEI LESEN
+────────────────────────────────────────────────────────────
+Alle Formularanfragen werden IMMER in dieser Datei gespeichert:
+
+  form_submissions.log  (liegt neben index.html auf dem Server)
+
+Falls Sie eine E-Mail verpasst haben: In dieser Datei sind
+ALLE Anfragen vollständig aufgezeichnet — als Sicherheitsnetz.
+
+Öffnen Sie die Datei per FTP oder cPanel → Dateimanager.
+
+────────────────────────────────────────────────────────────
+HÄUFIGE PROBLEME & LÖSUNGEN
+────────────────────────────────────────────────────────────
+Problem: E-Mails kommen im Spam an
+Lösung:  SMTP (Option B) aktivieren → landet nie im Spam
+
+Problem: E-Mails kommen gar nicht an (PHP mail() deaktiviert)
+Lösung:  SMTP (Option B) aktivieren — funktioniert immer
+
+Problem: "500 Internal Server Error" beim Absenden
+Lösung:  PHP ist nicht aktiv → Hosting-Support kontaktieren
+
+Problem: Log-Datei kann nicht geschrieben werden
+Lösung:  Dateirechte auf dem Server auf 755 setzen (cPanel →
+         Dateimanager → Rechte ändern)
+
+────────────────────────────────────────────────────────────
+UNTERSTÜTZUNG
+────────────────────────────────────────────────────────────
+Alle Anfragen gehen an: asnethschmid@gscheidhelfer.de
+Log-Backup:             form_submissions.log (auf dem Server)
+
+══════════════════════════════════════════════════════════════

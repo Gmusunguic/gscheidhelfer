@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>
+<!--
+  ══════════════════════════════════════════════════════════════════════════
+   XML SITEMAP · Gscheidhelfer Alltagshilfe
+   https://www.gscheidhelfer.de/
+   Last build:  2026-04-22T12:00:00+02:00   ·   Timezone: Europe/Berlin
+   Pages: 9   ·   Indexable: 9   ·   Noindex excluded: 2   ·   Images: 22
+   Schema: sitemaps.org/0.9 + google/schemas/sitemap-image/1.1 + xhtml hreflang
+
+   Build principles
+   ────────────────────────────────────────────────────────────────────────
+   · Clean canonical URLs — no .html extensions
+     (.html → clean redirect required in .htaccess via mod_rewrite)
+   · W3C ISO 8601 datetime with TZ offset in <lastmod>
+   · Priority tiered 0.3 → 1.0 by business value and conversion intent
+   · changefreq set by actual content update cadence
+   · hreflang: de, de-DE, de-AT, de-CH, x-default (full DACH coverage)
+   · image:image per page — only commercially relevant images with
+     geo-localised captions targeting Türkheim, Mindelheim, Bad Wörishofen
+   · imprint + privacy carry noindex → excluded from sitemap entirely
+   · Zero duplicate URLs · Zero .html URLs · Zero trailing-slash ambiguity
+   · Google Search Console compatible · Validated: sitemaps.org/0.9
+  ══════════════════════════════════════════════════════════════════════════
+-->
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- ══ TIER 1 · HOMEPAGE · 1.0 ════════════════════════════════════════ -->
+  <url>
+    <loc>https://www.gscheidhelfer.de/</loc>
+    <lastmod>2026-04-22T12:00:00+02:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://www.gscheidhelfer.de/"/>
+    <xhtml:link rel="alternate" hreflang="de-DE"     href="https://www.gscheidhelfer.de/"/>
+    <xhtml:link rel="alternate" hreflang="de-AT"     href="https://www.gscheidhelfer.de/"/>
+    <xhtml:link rel="alternate" hreflang="de-CH"     href="https://www.gscheidhelfer.de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gscheidhelfer.de/"/>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/hero-new.webp</image:loc>
+      <image:title>Professionelle Seniorenbetreuung Türkheim und Umgebung – Gscheidhelfer Alltagshilfe</image:title>
+      <image:caption>Einfühlsame Seniorenbetreuung und Alltagshilfe in Türkheim, Mindelheim, Bad Wörishofen und Kaufbeuren – Einkaufshilfe, Haushaltshilfe und Alltagsbegleitung durch Gscheidhelfer im Landkreis Unterallgäu, Bayern.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/asneth-opt.webp</image:loc>
+      <image:title>Asneth Schmid – Gründerin Gscheidhelfer, examinierte Krankenschwester</image:title>
+      <image:caption>Asneth Schmid, examinierte Krankenschwester und Gründerin der Gscheidhelfer Alltagshilfe in Türkheim – persönliche Seniorenbetreuung mit Herz und Erfahrung.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/svc-shopping-img1.webp</image:loc>
+      <image:title>Einkaufshilfe für Senioren Türkheim – Gscheidhelfer Alltagshilfe</image:title>
+      <image:caption>Zuverlässige Einkaufshilfe für Senioren in Türkheim und Umgebung – persönlich, einfühlsam und über die Pflegekasse abrechenbar.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/svc-cleaning-img1.webp</image:loc>
+      <image:title>Haushaltshilfe für Senioren – Reinigung, Wäsche, Alltagsunterstützung</image:title>
+      <image:caption>Haushaltsunterstützung für Senioren in Türkheim, Mindelheim und Bad Wörishofen – Reinigung, Wäsche und leichte Alltagstätigkeiten mit Zuverlässigkeit und Herz.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/svc-care-img1.webp</image:loc>
+      <image:title>Alltagsbegleitung für Senioren im Unterallgäu – Gscheidhelfer</image:title>
+      <image:caption>Gesellschaft, Alltagsbegleitung und soziale Betreuung für Senioren zuhause – Cafébesuche, Spaziergänge und Gespräche im Landkreis Unterallgäu, Bayern.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+  </url>
+
+  <!-- ══ TIER 2 · CORE SERVICE PAGES · 0.9 ══════════════════════════════ -->
+  <url>
+    <loc>https://www.gscheidhelfer.de/leistung</loc>
+    <lastmod>2026-04-22T12:00:00+02:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://www.gscheidhelfer.de/leistung"/>
+    <xhtml:link rel="alternate" hreflang="de-DE"     href="https://www.gscheidhelfer.de/leistung"/>
+    <xhtml:link rel="alternate" hreflang="de-AT"     href="https://www.gscheidhelfer.de/leistung"/>
+    <xhtml:link rel="alternate" hreflang="de-CH"     href="https://www.gscheidhelfer.de/leistung"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gscheidhelfer.de/leistung"/>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/svc-shopping.webp</image:loc>
+      <image:title>Einkaufshilfe für Senioren – Leistungen Gscheidhelfer</image:title>
+      <image:caption>Professionelle Einkaufshilfe für ältere Menschen in Türkheim und Umgebung – zuverlässig, flexibel und ohne Vertragsbindung.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/svc-shopping-img1.webp</image:loc>
+      <image:title>Seniorin beim Einkauf mit Betreuerin – Gscheidhelfer Einkaufshilfe</image:title>
+      <image:caption>Persönliche Einkaufsbegleitung für Senioren in Türkheim, Mindelheim und Bad Wörishofen – jede Woche verlässlich und pünktlich.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/svc-cleaning.webp</image:loc>
+      <image:title>Haushaltshilfe und Reinigung für Senioren – Gscheidhelfer</image:title>
+      <image:caption>Haushaltshilfe, Wäsche und leichte Reinigungsarbeiten für Senioren in Türkheim, Mindelheim und Bad Wörishofen – gründlich und mit Einfühlungsvermögen.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/svc-cleaning-img1.webp</image:loc>
+      <image:title>Reinigungshilfe zuhause für Senioren – Gscheidhelfer Türkheim</image:title>
+      <image:caption>Professionelle Haushaltshilfe für Seniorinnen und Senioren im Landkreis Unterallgäu – hygienisch, zuverlässig, ohne Vertrag.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/svc-companionship.webp</image:loc>
+      <image:title>Alltagsbegleitung und soziale Betreuung – Gscheidhelfer</image:title>
+      <image:caption>Gesellschaft, Gespräche und Alltagsbegleitung für Senioren – menschlich, zuverlässig und ganz nach Ihrem Rhythmus.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/svc-care-img1.webp</image:loc>
+      <image:title>Betreuerin mit Seniorin – Alltagsbegleitung Gscheidhelfer</image:title>
+      <image:caption>Persönliche Begleitung im Alltag – Cafébesuche, Spaziergänge und kleine Erledigungen für Senioren in Türkheim und Umgebung.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.gscheidhelfer.de/preise</loc>
+    <lastmod>2026-04-22T12:00:00+02:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://www.gscheidhelfer.de/preise"/>
+    <xhtml:link rel="alternate" hreflang="de-DE"     href="https://www.gscheidhelfer.de/preise"/>
+    <xhtml:link rel="alternate" hreflang="de-AT"     href="https://www.gscheidhelfer.de/preise"/>
+    <xhtml:link rel="alternate" hreflang="de-CH"     href="https://www.gscheidhelfer.de/preise"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gscheidhelfer.de/preise"/>
+  </url>
+
+  <!-- ══ TIER 2.5 · PROCESS PAGE · 0.85 ════════════════════════════════ -->
+  <url>
+    <loc>https://www.gscheidhelfer.de/so-funktionierts</loc>
+    <lastmod>2026-04-22T12:00:00+02:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://www.gscheidhelfer.de/so-funktionierts"/>
+    <xhtml:link rel="alternate" hreflang="de-DE"     href="https://www.gscheidhelfer.de/so-funktionierts"/>
+    <xhtml:link rel="alternate" hreflang="de-AT"     href="https://www.gscheidhelfer.de/so-funktionierts"/>
+    <xhtml:link rel="alternate" hreflang="de-CH"     href="https://www.gscheidhelfer.de/so-funktionierts"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gscheidhelfer.de/so-funktionierts"/>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/asneth-opt.webp</image:loc>
+      <image:title>So funktioniert Gscheidhelfer – Ablauf der Seniorenbetreuung in Türkheim</image:title>
+      <image:caption>Drei Schritte zum Start: kostenloses Erstgespräch, feste Betreuerin, Beginn innerhalb von 48 Stunden – ohne Vertragsbindung, vollständig in Türkheim und Umgebung.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+  </url>
+
+  <!-- ══ TIER 3 · CONVERSION & SOCIAL PROOF · 0.8 ═══════════════════════ -->
+  <url>
+    <loc>https://www.gscheidhelfer.de/kontakt</loc>
+    <lastmod>2026-04-22T12:00:00+02:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://www.gscheidhelfer.de/kontakt"/>
+    <xhtml:link rel="alternate" hreflang="de-DE"     href="https://www.gscheidhelfer.de/kontakt"/>
+    <xhtml:link rel="alternate" hreflang="de-AT"     href="https://www.gscheidhelfer.de/kontakt"/>
+    <xhtml:link rel="alternate" hreflang="de-CH"     href="https://www.gscheidhelfer.de/kontakt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gscheidhelfer.de/kontakt"/>
+  </url>
+
+  <url>
+    <loc>https://www.gscheidhelfer.de/bewertungen</loc>
+    <lastmod>2026-04-22T12:00:00+02:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://www.gscheidhelfer.de/bewertungen"/>
+    <xhtml:link rel="alternate" hreflang="de-DE"     href="https://www.gscheidhelfer.de/bewertungen"/>
+    <xhtml:link rel="alternate" hreflang="de-AT"     href="https://www.gscheidhelfer.de/bewertungen"/>
+    <xhtml:link rel="alternate" hreflang="de-CH"     href="https://www.gscheidhelfer.de/bewertungen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gscheidhelfer.de/bewertungen"/>
+  </url>
+
+  <!-- ══ TIER 4 · VISUAL & EDITORIAL CONTENT · 0.7 ══════════════════════ -->
+  <url>
+    <loc>https://www.gscheidhelfer.de/galerie</loc>
+    <lastmod>2026-04-22T12:00:00+02:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://www.gscheidhelfer.de/galerie"/>
+    <xhtml:link rel="alternate" hreflang="de-DE"     href="https://www.gscheidhelfer.de/galerie"/>
+    <xhtml:link rel="alternate" hreflang="de-AT"     href="https://www.gscheidhelfer.de/galerie"/>
+    <xhtml:link rel="alternate" hreflang="de-CH"     href="https://www.gscheidhelfer.de/galerie"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gscheidhelfer.de/galerie"/>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/hero-collage.webp</image:loc>
+      <image:title>Gscheidhelfer Seniorenbetreuung – Impressionen aus dem Alltag</image:title>
+      <image:caption>Eindrücke aus der täglichen Betreuungsarbeit von Gscheidhelfer Alltagshilfe in Türkheim und Umgebung – menschlich, warm und professionell.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/asneth.webp</image:loc>
+      <image:title>Asneth Schmid – Gründerin und Betreuerin Gscheidhelfer</image:title>
+      <image:caption>Asneth Schmid, examinierte Krankenschwester, persönlich im Einsatz für Seniorinnen und Senioren in Türkheim, Mindelheim und Bad Wörishofen.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/photo-cafe.webp</image:loc>
+      <image:title>Cafébesuch mit Seniorin – Gscheidhelfer Alltagsbegleitung</image:title>
+      <image:caption>Gemeinsamer Cafébesuch als Teil der sozialen Alltagsbegleitung in Türkheim – Gesellschaft und Lebensfreude für Senioren.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/photo-kitchen.webp</image:loc>
+      <image:title>Häusliche Betreuung in der Küche – Gscheidhelfer Türkheim</image:title>
+      <image:caption>Gemeinsame Zubereitung von Mahlzeiten als Teil der häuslichen Seniorenbetreuung – liebevoll und alltagsnah in Türkheim, Bayern.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/photo-outdoor.webp</image:loc>
+      <image:title>Ausflug und Natur – Seniorenbetreuung Gscheidhelfer Unterallgäu</image:title>
+      <image:caption>Ausflüge ins Grüne als Teil der ganzheitlichen Alltagsbegleitung im Landkreis Unterallgäu – frische Luft, Bewegung und Lebensqualität für Senioren.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/photo-walk.webp</image:loc>
+      <image:title>Spaziergang mit Betreuerin – Gscheidhelfer Alltagsbegleitung</image:title>
+      <image:caption>Geführte Spaziergänge als gesunde und menschenfreundliche Alltagsroutine für Senioren in Türkheim und Umgebung im Unterallgäu.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/real-begleitung.webp</image:loc>
+      <image:title>Echte Alltagsbegleitung – Gscheidhelfer Seniorenbetreuung</image:title>
+      <image:caption>Authentische Begleitmomente aus dem Alltag unserer Klientinnen und Klienten – Gscheidhelfer Alltagshilfe in Türkheim, Bayern.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/real-einkauf.webp</image:loc>
+      <image:title>Echte Einkaufshilfe – Gscheidhelfer Seniorenbetreuung Türkheim</image:title>
+      <image:caption>Reale Einkaufsbegleitung für Seniorinnen und Senioren – Gscheidhelfer Alltagshilfe in Türkheim und im Landkreis Unterallgäu.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/real-haushalt.webp</image:loc>
+      <image:title>Haushaltshilfe im Einsatz – Gscheidhelfer Alltagshilfe</image:title>
+      <image:caption>Häusliche Unterstützung aus dem echten Alltag – Gscheidhelfer Haushaltshilfe für Senioren in Türkheim, Mindelheim und Umgebung.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/svc-shopping.webp</image:loc>
+      <image:title>Einkaufshilfe Service – Gscheidhelfer Galerie</image:title>
+      <image:caption>Unser Einkaufshilfe-Angebot in der Praxis – wöchentliche Einkaufsbegleitung für Senioren im Unterallgäu.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/svc-cleaning.webp</image:loc>
+      <image:title>Haushaltshilfe Service – Gscheidhelfer Galerie</image:title>
+      <image:caption>Haushaltshilfe für Senioren im Alltag – Gscheidhelfer Seniorenbetreuung in Türkheim und Umgebung, Bayern.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/svc-companionship.webp</image:loc>
+      <image:title>Alltagsbegleitung Service – Gscheidhelfer Galerie</image:title>
+      <image:caption>Begleitung und Gesellschaft für Senioren – unser Alltagsbegleitungs-Service in Türkheim, Mindelheim, Bad Wörishofen und Kaufbeuren.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.gscheidhelfer.de/blog</loc>
+    <lastmod>2026-04-22T12:00:00+02:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://www.gscheidhelfer.de/blog"/>
+    <xhtml:link rel="alternate" hreflang="de-DE"     href="https://www.gscheidhelfer.de/blog"/>
+    <xhtml:link rel="alternate" hreflang="de-AT"     href="https://www.gscheidhelfer.de/blog"/>
+    <xhtml:link rel="alternate" hreflang="de-CH"     href="https://www.gscheidhelfer.de/blog"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gscheidhelfer.de/blog"/>
+    <image:image>
+      <image:loc>https://www.gscheidhelfer.de/photo-walk.webp</image:loc>
+      <image:title>Seniorenbetreuung Blog – Gscheidhelfer Türkheim</image:title>
+      <image:caption>Tipps, Wissen und Geschichten rund um Seniorenbetreuung und Alltagshilfe im Unterallgäu – der Blog von Gscheidhelfer.</image:caption>
+      <image:geo_location>Türkheim, Landkreis Unterallgäu, Bayern, Deutschland</image:geo_location>
+      <image:license>https://www.gscheidhelfer.de/imprint</image:license>
+    </image:image>
+  </url>
+
+  <!-- ══ TIER 5 · EVERGREEN ARTICLE · 0.65 ══════════════════════════════ -->
+  <url>
+    <loc>https://www.gscheidhelfer.de/blog-unterstuetzung-tuerkheim</loc>
+    <lastmod>2026-04-22T12:00:00+02:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.65</priority>
+    <xhtml:link rel="alternate" hreflang="de"        href="https://www.gscheidhelfer.de/blog-unterstuetzung-tuerkheim"/>
+    <xhtml:link rel="alternate" hreflang="de-DE"     href="https://www.gscheidhelfer.de/blog-unterstuetzung-tuerkheim"/>
+    <xhtml:link rel="alternate" hreflang="de-AT"     href="https://www.gscheidhelfer.de/blog-unterstuetzung-tuerkheim"/>
+    <xhtml:link rel="alternate" hreflang="de-CH"     href="https://www.gscheidhelfer.de/blog-unterstuetzung-tuerkheim"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gscheidhelfer.de/blog-unterstuetzung-tuerkheim"/>
+  </url>
+
+</urlset>

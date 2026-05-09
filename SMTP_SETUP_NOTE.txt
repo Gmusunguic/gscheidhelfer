@@ -1,0 +1,12 @@
+
+IMPORTANT GMAIL NOTE
+
+Google may block normal Gmail passwords for SMTP.
+If email sending fails:
+
+1. Enable 2-Factor Authentication on Gmail
+2. Generate a Gmail App Password
+3. Replace SMTP_PASSWORD with the App Password
+
+Recommended long-term:
+Use SMTP2GO or Brevo instead of personal Gmail.
